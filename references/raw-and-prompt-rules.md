@@ -5,6 +5,7 @@
 - ingest 전 프롬프트 원소스와 추가 데이터는 `project_wiki/RAW/`에 저장한다.
 - ingest로 컴파일한 md 파일은 `project_wiki/WIKI/`에 저장한다.
 - ingest가 완료된 원소스는 `project_wiki/RAW/`에서 `project_wiki/ARCHIVE/`로 이동한다.
+- 새 컴퓨터 또는 새 운영 환경에서 `project_wiki` 루트가 아직 확정되지 않았다면 저장 작업 전에 대장에게 최초 1회 저장 기준 경로를 묻는다.
 - `raw 저장`과 `프롬프트 저장` 요청은 기본적으로 RAW 파일 생성 직후 WIKI 생성과 ARCHIVE 이동까지 수행한다.
 - 문서 유형별 하위 폴더를 만들지 않는다. `artifactType`, `category`, `tags`로 분류한다.
 
@@ -46,7 +47,7 @@ type: raw-source
 aliases: []
 description: "English 1-2 sentence routing summary."
 author:
-  - "[[intin]]"
+  - "{author-wiki-link}"
 date created: YYYY-MM-DDTHH:mm
 date modified: YYYY-MM-DDTHH:mm
 date captured: YYYY-MM-DDTHH:mm
@@ -76,7 +77,7 @@ aliases:
   - "{prompt-name}"
 description: "Prompt request and model result captured for reuse in project planning and prompt engineering."
 author:
-  - "[[intin]]"
+  - "{author-wiki-link}"
 date created: YYYY-MM-DDTHH:mm
 date modified: YYYY-MM-DDTHH:mm
 date captured: YYYY-MM-DDTHH:mm
