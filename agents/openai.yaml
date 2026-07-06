@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Prompt Ingest"
+  short_description: "my_note 이유 확인 후 RAW 저장, WIKI 생성, ARCHIVE 이동"
+  default_prompt: "프롬프트 저장 이유를 한 번만 물어 my_note에 기록하고 RAW 저장 후 WIKI 생성과 ARCHIVE 이동까지 진행해줘."
